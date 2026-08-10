@@ -1,0 +1,6 @@
+{
+  "name": "도장 품질 대시보드 및 AI 진단",
+  "description": "자동차 도장 공정의 도막 두께, Cpk, X-관리도를 모니터링하고, 실제 데이터를 업로드 및 입력하여 AI 품질 진단과 조치 계획을 판단하는 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
